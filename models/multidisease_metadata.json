@@ -17,12 +17,12 @@
         "exercise_hours",
         "family_history"
     ],
-    "training_date": "2025-10-13 22:34:16",
+    "training_date": "2026-12-16 20:05:04",
     "training_samples": 6524,
     "accuracies": {
-        "Diabetes": 0.934,
-        "Heart Disease": 0.948,
-        "Hypertension": 0.965,
-        "Stroke": 0.929
+        "Diabetes": 0.933,
+        "Heart Disease": 0.945,
+        "Hypertension": 0.968,
+        "Stroke": 0.931
     }
 }

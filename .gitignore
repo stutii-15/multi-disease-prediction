@@ -1,24 +1,27 @@
 # Virtual environment
 venv/
 .venv/
+env/
 
-# Python
+# Python cache
 __pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
+*.pyc
+*.pyo
 
-# IDE
+# VS Code settings
 .vscode/
-.idea/
 
-# OS
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*.zip
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
 .DS_Store
 Thumbs.db
-
-# Streamlit
-.streamlit/
-
-# Jupyter
-.ipynb_checkpoints/
