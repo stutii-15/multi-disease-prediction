@@ -1,67 +1,81 @@
-# 🏥 Multi-Disease Prediction System
 
-AI-powered disease risk prediction using machine learning. This project includes two Streamlit web applications:
+# 🩺 Multi-Disease Prediction System
 
-| App | Command | Predicts |
-|-----|---------|----------|
-| 💧 **Water-Borne Disease Warning** | `streamlit run app.py` | Cholera, Typhoid, Dysentery, Hepatitis A |
-| 🏥 **Multi-Disease Prediction** | `streamlit run app_multidisease.py` | Diabetes, Heart Disease, Hypertension, Stroke |
+A machine learning-based web application that helps predict the risk of different diseases based on health-related information provided by the user.
 
-## 📁 Project Structure
+## About the Project
 
-```
-multi-disease-prediction/
-├── app.py                            # Water-borne disease Streamlit app
-├── app_multidisease.py               # Multi-disease health Streamlit app
-├── create_dataset.py                 # Generate water quality dataset
-├── create_and_train.py               # Train water-disease models
-├── create_and_train_multidisease.py  # Train multi-disease models
-├── requirements.txt                  # Python dependencies
-├── data/                             # Datasets
-│   ├── raw/                          # Raw training data
-│   ├── water_disease_dataset.csv
-│   └── multidisease_dataset.csv
-├── models/                           # Pre-trained ML models (.pkl)
-├── reports/                          # Training reports & confusion matrices
-└── notebooks/                        # Jupyter notebooks
-```
+I developed this project to explore how machine learning can be used in healthcare. It allows users to enter basic health information and view preliminary risk predictions through a simple and interactive web interface.
 
-## 🚀 Setup & Run
+## Features
 
-```bash
-# 0. Clone the Repo
-git clone https://github.com/Silver595/multi-disease-prediction.git
-cd multi-disease-prediction
+- Diabetes Prediction
+- Heart Disease Prediction
+- Hypertension Prediction
+- Stroke Prediction
+- Simple and interactive user interface
+- Machine learning-based predictions
 
-# 1. Create virtual environment
-python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # Mac/Linux
+## Technologies Used
 
-# 2. Install dependencies
-pip install -r requirements.txt
+- Python
+- Streamlit
+- Pandas & NumPy
+- Scikit-learn
+- Machine Learning
 
-# 3. Run either app
-streamlit run app.py                  # Water-borne disease app
-streamlit run app_multidisease.py     # Multi-disease app
-```
+## How to Run the Project
 
-> **Note:** Pre-trained models are already included in `models/`. No retraining needed.
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/stutii-15/multi-disease-prediction.git
+   ```
 
-## 🔄 Retraining Models (Optional)
+2. Open the project folder:
+   ```bash
+   cd multi-disease-prediction
+   ```
 
-```bash
-# Water-borne disease models
-python create_dataset.py        # Generate dataset
-python create_and_train.py      # Train models
+3. Install the required libraries:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-# Multi-disease models
-python create_and_train_multidisease.py   # Generates data + trains models
-```
+4. Run the application:
+   ```bash
+   streamlit run app_multidisease.py
+   ```
 
-## 🛠️ Tech Stack
+## What I Learned
 
-- **Frontend:** Streamlit
-- **ML:** XGBoost, scikit-learn, imbalanced-learn (SMOTE)
-- **Data:** pandas, NumPy
-- **Visualization:** Plotly, Matplotlib, Seaborn
+- Basics of machine learning and prediction models.
+- Handling and preprocessing data using Python.
+- Building an interactive application with Streamlit.
+- Integrating machine learning models into a web application.
+
+## Author
+
+**Stuti Bastwade**
+
+Electronics and Computer Engineering Student
+
+[GitHub Profile](https://github.com/stutii-15)
+
+---
+
+
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/c50031c2-b368-4a6b-9f32-1834c3fee1d4" />
+
+<img width="1916" height="888" alt="image" src="https://github.com/user-attachments/assets/78a2bfcb-9a65-495c-80a9-8fe087ba63c9" />
+
+<img width="1915" height="824" alt="image" src="https://github.com/user-attachments/assets/49d7eb18-ffd6-424e-94f1-895c8b66e435" />
+
+<img width="1902" height="887" alt="image" src="https://github.com/user-attachments/assets/4745f6c6-73db-4ea0-a106-c5b9f2c77d8f" />
+
+<img width="1919" height="887" alt="image" src="https://github.com/user-attachments/assets/e5335789-39a9-4682-90d9-4db2424c4791" />
+
+<img width="1919" height="870" alt="image" src="https://github.com/user-attachments/assets/d1aee762-fcbb-4f99-a6cb-182a804f4ffa" />
+
+
+
+*This project is developed for educational purposes. Predictions are for learning and informational purposes only and should not replace professional medical advice.*
