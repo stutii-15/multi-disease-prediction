@@ -74,5 +74,8 @@ Electronics and Computer Engineering Student
 
 <img width="1919" height="887" alt="image" src="https://github.com/user-attachments/assets/e5335789-39a9-4682-90d9-4db2424c4791" />
 
+<img width="1919" height="870" alt="image" src="https://github.com/user-attachments/assets/d1aee762-fcbb-4f99-a6cb-182a804f4ffa" />
+
+
 
 *This project is developed for educational purposes. Predictions are for learning and informational purposes only and should not replace professional medical advice.*
