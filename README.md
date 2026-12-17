@@ -28,7 +28,7 @@ I developed this project to explore how machine learning can be used in healthca
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/multi-disease-prediction.git
+   git clone https://github.com/stutii-15/multi-disease-prediction.git
    ```
 
 2. Open the project folder:
@@ -62,5 +62,17 @@ Electronics and Computer Engineering Student
 [GitHub Profile](https://github.com/stutii-15)
 
 ---
+
+
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/c50031c2-b368-4a6b-9f32-1834c3fee1d4" />
+
+<img width="1916" height="888" alt="image" src="https://github.com/user-attachments/assets/78a2bfcb-9a65-495c-80a9-8fe087ba63c9" />
+
+<img width="1915" height="824" alt="image" src="https://github.com/user-attachments/assets/49d7eb18-ffd6-424e-94f1-895c8b66e435" />
+
+<img width="1902" height="887" alt="image" src="https://github.com/user-attachments/assets/4745f6c6-73db-4ea0-a106-c5b9f2c77d8f" />
+
+<img width="1919" height="887" alt="image" src="https://github.com/user-attachments/assets/e5335789-39a9-4682-90d9-4db2424c4791" />
+
 
 *This project is developed for educational purposes. Predictions are for learning and informational purposes only and should not replace professional medical advice.*
