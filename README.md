@@ -57,9 +57,9 @@ I developed this project to explore how machine learning can be used in healthca
 
 **Stuti Bastwade**
 
-Computer Engineering Student
+Electronics and Computer Engineering Student
 
-[GitHub Profile](https://github.com/YOUR_USERNAME)
+[GitHub Profile](https://github.com/stutii-15)
 
 ---
 
